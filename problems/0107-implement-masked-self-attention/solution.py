@@ -13,7 +13,7 @@ def masked_attention(Q: np.ndarray, K: np.ndarray, V: np.ndarray, mask: np.ndarr
     # Your code here
     d_dim = np.sqrt(Q.shape[1])
 
-    scores = np.add(((Q@K.T)/d_dim), mask)
+    scores = ((Q@K.T)/d_dim)+mask
 
 
     exp_scores = np.exp(scores-np.max(scores, axis=-1, keepdims=True))
