@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:58:26.517Z",
+  "generated_at": "2026-11-28T21:43:03.040Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -226,6 +226,17 @@
       "last_pushed_at": "2026-11-28T20:58:24.126Z",
       "language": "python",
       "lines": 22
+    },
+    "math:939": {
+      "kind": "math",
+      "id": "939",
+      "title": "Why a Bigger Math Corpus Keeps Paying Off: Passes Over Each Corpus and the 500B-Token Mixture",
+      "difficulty": "easy",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/939",
+      "path": "math/0939-why-a-bigger-math-corpus-keeps-paying-off-passes-over-each-corpus-and-the-500b-token-mixture",
+      "first_solved_at": "2026-11-28T21:43:02.415Z",
+      "last_pushed_at": "2026-11-28T21:43:02.415Z"
     }
   }
 }
