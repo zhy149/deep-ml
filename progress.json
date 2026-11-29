@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:43:03.040Z",
+  "generated_at": "2026-11-29T21:06:32.133Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -237,6 +237,19 @@
       "path": "math/0939-why-a-bigger-math-corpus-keeps-paying-off-passes-over-each-corpus-and-the-500b-token-mixture",
       "first_solved_at": "2026-11-28T21:43:02.415Z",
       "last_pushed_at": "2026-11-28T21:43:02.415Z"
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-11-29T21:06:31.550Z",
+      "last_pushed_at": "2026-11-29T21:06:31.550Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }
