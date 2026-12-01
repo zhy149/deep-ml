@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:22:32.479Z",
+  "generated_at": "2026-12-01T04:27:17.190Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -355,6 +355,19 @@
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-12-01T04:22:31.915Z",
       "last_pushed_at": "2026-12-01T04:22:31.915Z"
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-01T04:27:16.548Z",
+      "last_pushed_at": "2026-12-01T04:27:16.548Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
