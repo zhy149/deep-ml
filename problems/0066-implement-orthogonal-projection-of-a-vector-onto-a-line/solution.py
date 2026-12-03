@@ -9,6 +9,6 @@ def orthogonal_projection(v, L):
     :return: List representing the projection of v onto L
     """
     v_arr, l_arr = np.array(v), np.array(L)
-    len_proj = np.dot(v_arr, l_arr)/np.linalg.norm(l_arr)
-    return ((len_proj/np.linalg.norm(l_arr))*l_arr).tolist()
+    len_proj = np.dot(v_arr, l_arr)/np.dot(l_arr, l_arr)
+    return (len_proj*l_arr).tolist()
 
