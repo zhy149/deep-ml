@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**53** solved · 32 problems · 0 labs · 16 math · 5 intuition
+**54** solved · 32 problems · 0 labs · 17 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -57,6 +57,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-11-29 | [solution](math/0019-probability-fundamentals) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-11-17 | [solution](math/0007-vector-operations) |
 | [Why a Bigger Math Corpus Keeps Paying Off: Passes Over Each Corpus and the 500B-Token Mixture](https://www.deep-ml.com/math-problems/939) | easy | 2026-11-28 | [solution](math/0939-why-a-bigger-math-corpus-keeps-paying-off-passes-over-each-corpus-and-the-500b-token-mixture) |
+| [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-12-04 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-01 | [solution](math/0011-determinants-and-trace) |
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-11-14 | [solution](math/0012-inverse-and-rank) |
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-12-03 | [solution](math/0034-least-squares-and-the-normal-equations) |
