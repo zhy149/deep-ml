@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:26:27.938Z",
+  "generated_at": "2026-12-04T18:28:19.599Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -668,6 +668,19 @@
       "path": "math/0004-backpropagation-and-the-chain-rule",
       "first_solved_at": "2026-12-04T18:25:49.122Z",
       "last_pushed_at": "2026-12-04T18:26:27.230Z"
+    },
+    "intuition:the-billionaire": {
+      "kind": "intuition",
+      "id": "the-billionaire",
+      "title": "The billionaire",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/the-billionaire",
+      "path": "intuition/the-billionaire-the-billionaire",
+      "first_solved_at": "2026-12-04T18:28:18.947Z",
+      "last_pushed_at": "2026-12-04T18:28:18.947Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
