@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:07:32.953Z",
+  "generated_at": "2026-12-04T01:07:38.385Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -554,7 +554,7 @@
       "url": "https://www.deep-ml.com/math-problems/5",
       "path": "math/0005-gradient-descent-updates",
       "first_solved_at": "2026-12-04T01:07:19.333Z",
-      "last_pushed_at": "2026-12-04T01:07:32.299Z"
+      "last_pushed_at": "2026-12-04T01:07:37.746Z"
     }
   }
 }
