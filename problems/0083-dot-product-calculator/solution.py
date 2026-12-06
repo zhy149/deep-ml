@@ -10,7 +10,4 @@ def calculate_dot_product(vec1, vec2):
         The dot product of the two vectors.
     """
     # Your code here
-    try:
-        return np.dot(vec1, vec2)
-    except:
-        return -1
+    return np.dot(vec1, vec2)
