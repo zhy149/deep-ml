@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:41:11.936Z",
+  "generated_at": "2026-12-06T20:49:01.524Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -47,7 +47,7 @@
       "url": "https://www.deep-ml.com/math-problems/7",
       "path": "math/0007-vector-operations",
       "first_solved_at": "2026-11-17T17:30:32.568Z",
-      "last_pushed_at": "2026-11-17T17:30:32.568Z"
+      "last_pushed_at": "2026-12-06T20:49:00.958Z"
     },
     "math:9": {
       "kind": "math",
