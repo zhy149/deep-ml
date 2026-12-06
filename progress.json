@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:59:18.821Z",
+  "generated_at": "2026-12-06T23:00:10.407Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -132,9 +132,9 @@
       "url": "https://www.deep-ml.com/problems/5",
       "path": "problems/0005-scalar-multiplication-of-a-matrix",
       "first_solved_at": "2026-11-17T18:02:32.039Z",
-      "last_pushed_at": "2026-11-17T18:02:32.039Z",
+      "last_pushed_at": "2026-12-06T23:00:09.739Z",
       "language": "python",
-      "lines": 5
+      "lines": 6
     },
     "problem:116": {
       "kind": "problem",
