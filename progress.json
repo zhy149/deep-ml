@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:49:01.524Z",
+  "generated_at": "2026-12-06T21:09:30.553Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -58,7 +58,7 @@
       "url": "https://www.deep-ml.com/math-problems/9",
       "path": "math/0009-matrix-basics",
       "first_solved_at": "2026-11-17T17:31:51.211Z",
-      "last_pushed_at": "2026-11-17T17:31:51.211Z"
+      "last_pushed_at": "2026-12-06T21:09:29.571Z"
     },
     "math:8": {
       "kind": "math",
