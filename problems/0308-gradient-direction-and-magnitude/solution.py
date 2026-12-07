@@ -14,7 +14,14 @@ def gradient_direction_magnitude(gradient: list) -> dict:
         - descent_direction: Unit vector in direction of steepest descent
     """
     # Your code here
-    if np.linalg.norm(np.array(gradient), ord=2) == 0:
-        return {'magnitude': 0.0, 'direction': [0]*len(gradient), 'descent_direction': [0]*len(gradient)}
-
-    return {'magnitude': np.linalg.norm(np.array(gradient), ord=2), 'direction': list(np.array(gradient)/np.linalg.norm(np.array(gradient))), 'descent_direction': list(np.array(gradient)/-np.linalg.norm(np.array(gradient)))}
+    mag = np.linalg.norm(gradient)
+    if mag == 0.0:
+        as_vec = [0.0]*len(gradient)
+        ds_vec = as_vec
+    else:
+        as_vec = gradient/mag
+        ds_vec = as_vec*(-1)
+    ret_dict = {"magnitude": mag,
+                "direction": as_vec,
+                "descent_direction": ds_vec}
+    return ret_dict
