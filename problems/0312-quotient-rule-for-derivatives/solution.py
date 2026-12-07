@@ -1,14 +1,5 @@
 import numpy as np
 
-def calc_val_n_deri(f_coeffs: list, x: float) -> float:
-    
-    val, deri = 0, 0
-    for c in f_coeffs:
-        deri = deri*x+val
-        val = val*x+c
-
-    return val, deri
-
 def quotient_rule_derivative(g_coeffs: list, h_coeffs: list, x: float) -> float:
     """
     Compute the derivative of f(x) = g(x)/h(x) at point x using the quotient rule.
@@ -22,9 +13,7 @@ def quotient_rule_derivative(g_coeffs: list, h_coeffs: list, x: float) -> float:
         The derivative value f'(x)
     """
     # Your code here
-    try:
-        g_val, g_deri = calc_val_n_deri(g_coeffs, x)
-        h_val, h_deri = calc_val_n_deri(h_coeffs, x)
-        return (g_deri*h_val-h_deri*g_val)/(h_val**2)
-    except:
-        raise ValueError
+    g_val, h_val = np.polyval(g_coeffs, x), np.polyval(h_coeffs, x)
+    g_polyder, h_polyder = np.polyder(g_coeffs, m=1), np.polyder(h_coeffs, m=1)
+    g_der, h_der = np.polyval(g_polyder, x), np.polyval(h_polyder, x)
+    return (g_der*h_val-h_der*g_val)/(h_val**2)
