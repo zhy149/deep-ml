@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:23:54.557Z",
+  "generated_at": "2026-12-07T00:44:45.218Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -260,7 +260,7 @@
       "url": "https://www.deep-ml.com/math-problems/18",
       "path": "math/0018-descriptive-statistics",
       "first_solved_at": "2026-11-29T21:15:12.982Z",
-      "last_pushed_at": "2026-11-29T21:15:12.982Z"
+      "last_pushed_at": "2026-12-07T00:44:44.645Z"
     },
     "math:19": {
       "kind": "math",
