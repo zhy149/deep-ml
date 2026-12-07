@@ -1,20 +1,13 @@
 import numpy as np
 
-# Use Horner's method and calculate polynomial's derivative
-
-def polynomial_value_and_derivative(coeffs, x):
-    """
-    coeffs 按幂次从高到低排列。
-    返回P(x), P'(x)。
-    """
-    value = coeffs[0]
-    derivative = 0
+def calc_val_n_deri(f_coeffs: list, x: float) -> float:
     
-    for coefficient in coeffs[1:]:
-        derivative = derivative*x + value
-        value = value*x + coefficient
+    val, deri = 0, 0
+    for c in f_coeffs:
+        deri = deri*x+val
+        val = val*x+c
 
-    return value, derivative
+    return val, deri
 
 def quotient_rule_derivative(g_coeffs: list, h_coeffs: list, x: float) -> float:
     """
@@ -29,14 +22,9 @@ def quotient_rule_derivative(g_coeffs: list, h_coeffs: list, x: float) -> float:
         The derivative value f'(x)
     """
     # Your code here
-    g, g_prime = polynomial_value_and_derivative(g_coeffs, x)
-    h, h_prime = polynomial_value_and_derivative(h_coeffs, x)
-
-    if h == 0:
-        raise ValueError("h(x) cannot be zero.")
-
-    # f'(x) = [g'(x)h(x) - g(x)h'(x)]/[h(x)]^2
-
-    return (g_prime*h - g*h_prime) / (h**2)
-    
-    
+    try:
+        g_val, g_deri = calc_val_n_deri(g_coeffs, x)
+        h_val, h_deri = calc_val_n_deri(h_coeffs, x)
+        return (g_deri*h_val-h_deri*g_val)/(h_val**2)
+    except:
+        raise ValueError
