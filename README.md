@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**59** solved · 32 problems · 0 labs · 18 math · 9 intuition
+**60** solved · 32 problems · 0 labs · 19 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -54,6 +54,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-11-29 | [solution](math/0033-expectation-and-variance-algebra) |
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-04 | [solution](math/0005-gradient-descent-updates) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-11-17 | [solution](math/0009-matrix-basics) |
+| [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-09 | [solution](math/0030-ml-workflow-basics) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-11-29 | [solution](math/0019-probability-fundamentals) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-11-17 | [solution](math/0007-vector-operations) |
 | [Why a Bigger Math Corpus Keeps Paying Off: Passes Over Each Corpus and the 500B-Token Mixture](https://www.deep-ml.com/math-problems/939) | easy | 2026-11-28 | [solution](math/0939-why-a-bigger-math-corpus-keeps-paying-off-passes-over-each-corpus-and-the-500b-token-mixture) |
