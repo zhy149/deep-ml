@@ -18,9 +18,11 @@ def linear_regression_gradient_descent(X: np.ndarray, y: np.ndarray, alpha: floa
     theta = np.zeros((n, 1))  # Initialize weights to zeros
 
     # Your code here: implement gradient descent
-    for _ in range(iterations):
+    for _ in range(iterations): # forward-backward iterations times
+        # calculate predict y
         y_hat = X@theta
-        loss = y_hat-y
+        loss = y_hat-y # calculate loss
         g = (X.T@loss)/m
         theta -= alpha*g
+
     return theta.flatten()
