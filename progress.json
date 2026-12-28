@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:02:53.716Z",
+  "generated_at": "2026-12-28T20:10:58.123Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -643,7 +643,7 @@
       "url": "https://www.deep-ml.com/problems/23",
       "path": "problems/0023-softmax-activation-function-implementation",
       "first_solved_at": "2026-12-04T17:00:22.230Z",
-      "last_pushed_at": "2026-12-04T17:00:22.230Z",
+      "last_pushed_at": "2026-12-28T20:10:57.201Z",
       "language": "python",
       "lines": 10
     },
